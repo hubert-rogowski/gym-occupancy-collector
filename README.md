@@ -7,9 +7,7 @@ An hourly data pipeline that records how many people are inside a gym and enrich
 - **99.6% data completeness**, 13 June – 30 November 2026 (4,087 of 4,104 expected hourly rows)
 - **Stack:** Python, Selenium (headless Chrome), OpenWeather API, pandas, `holidays`, cron, Linux
 
-<!-- TODO: add heatmap once generated
 ![Average occupancy by weekday and hour](docs/heatmap_weekday_hour.png)
--->
 
 ---
 
