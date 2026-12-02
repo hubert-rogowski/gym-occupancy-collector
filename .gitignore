@@ -1,0 +1,6 @@
+.env
+reports/
+errorLogs/
+venv/
+__pycache__/
+*.save
