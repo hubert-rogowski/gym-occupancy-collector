@@ -4,3 +4,4 @@ errorLogs/
 venv/
 __pycache__/
 *.save
+*.log
