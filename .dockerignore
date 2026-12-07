@@ -1,0 +1,21 @@
+# Secrets: never in the image
+.env
+.env.example
+
+# Python / local environment
+.venv
+__pycache__
+*.log
+
+# Git
+.git
+.gitignore
+
+# Data and analysis (not part of the collector)
+reports
+analysis
+docs
+errorLogs
+
+# Documentation
+README.md
